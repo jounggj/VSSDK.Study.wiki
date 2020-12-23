@@ -1,6 +1,6 @@
 • VSSDK Samples
 	○ https://github.com/Microsoft/VSSDK-Extensibility-Samples
-• 
+
 • First Extension: Custom Menu Item 추가하기
 	○ New Project --> Visual C# --> Extensibility --> Command
 	○ HelloWorldPackage.vsct 파일 편집
